@@ -1,0 +1,6 @@
+@c__asp_application_HostAddress = http://localhost:5064
+
+GET {{c__asp_application_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
